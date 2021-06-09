@@ -1,14 +1,19 @@
 * Front end routes
-/login  login route
-/sign-up sign-up route
+/login   GET login route
+/sign-up POST sign-up route
+/stocks/:id GET view stock information and price chart.
 
+
+/user/:id/transaction  GET view user's transaction history
+/user/:id/friends      GET friend list
+![](https://drive.google.com/file/d/1rG0HhLtqIm3-_7NKJx3_Ec6BcriHdKAE/view?usp=sharing)
 
 / homepage go to stocks and charts.
-/portfolio see their portfolio
-/friends see friends and their portfolio.
+/portfolio see friend's portfolio
+/friends see friends
 
 * Back-end routes:
 
-/API/stocks GET Pull up a list of stocks and price history.
-/API/user/:user-id/portfolio GET Pull up user's portfolio.
+/API/stocks             GET 
+/API/user/:id/portfolio GET 
 /API/transaction/ 
