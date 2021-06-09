@@ -1,3 +1,7 @@
+# Diagram
+![](https://github.com/duydao92/roninhood/blob/main/roninhood/src/DB%20Diagram.png)
+
+
 * Front end routes
 /login   GET login route
 /sign-up POST sign-up route
